@@ -174,69 +174,60 @@ footer{color:var(--muted);font-size:13px;margin-top:46px;text-align:center}
 .pay span{font-size:13px;color:var(--muted)}
 .pay b{font-size:17px;color:var(--money);white-space:nowrap;font-variant-numeric:tabular-nums}
 .pay div:first-child b{color:var(--text)}
-.names{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0}
-.names li{font-size:13px;font-weight:600;border-radius:999px;padding:5px 11px;background:color-mix(in srgb,var(--c) 14%,rgba(0,0,0,.3));border:1px solid color-mix(in srgb,var(--c) 28%,transparent);transition:background .25s,border-color .25s}
-.names li:hover{background:color-mix(in srgb,var(--c) 28%,rgba(0,0,0,.3));border-color:var(--c)}
+.names{list-style:none;padding:0}
+.names li{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 10px;min-height:46px;padding:9px 2px;border-top:1px solid color-mix(in srgb,var(--c) 18%,transparent);font-size:14px}
+.names b{font-weight:600}
+.names span{display:flex;gap:5px;margin-left:auto}
+.names i{font-style:normal;font-size:12px;font-weight:600;border-radius:8px;padding:3px 9px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,rgba(0,0,0,.3))}
 .callout{margin-top:20px;border-radius:18px;padding:14px 18px;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:15px}
 
 /* raiding */
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:6px 6px 14px;margin-bottom:20px;animation:pop .55s var(--ease) both}
-.panel>h3{font:500 16px var(--display);padding:16px 16px 6px}
-.scroll{overflow-x:auto;scrollbar-width:thin}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th{font-size:12px;font-weight:600;color:var(--muted);text-align:left;padding:10px 14px;white-space:nowrap}
-td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:middle}
-tbody tr{transition:background .25s}
-tbody tr:hover{background:rgba(255,255,255,.04)}
-td:first-child{font-weight:700;min-width:150px}
-td.m{font-variant-numeric:tabular-nums;white-space:nowrap}
-th.r-u{color:var(--money)}th.r-e{color:var(--purple)}th.r-l{color:var(--gold)}
-.sub2{display:block;font-size:12px;font-weight:500;color:var(--muted);margin-top:1px}
-.bar2{display:flex;height:6px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.06);margin-top:7px;min-width:120px}
-.bar2 i{display:block;transform-origin:left;animation:grow .9s var(--ease) both;animation-delay:calc(.15s + var(--r)*28ms)}
-@keyframes grow{from{transform:scaleX(0)}}
-.legend{display:flex;gap:14px;flex-wrap:wrap;padding:6px 16px 0;font-size:13px;color:var(--muted)}
-.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;background:var(--k)}
-.rar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
-.rc{border-radius:22px;padding:18px;background:radial-gradient(120% 90% at 100% 0%,color-mix(in srgb,var(--c) 26%,transparent),transparent 62%),var(--panel);border:1px solid color-mix(in srgb,var(--c) 38%,transparent);animation:deal .7s var(--ease) both;animation-delay:calc(var(--i)*90ms);transition:transform .4s var(--ease),box-shadow .4s,border-color .4s}
-.rc:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 22px 46px -22px var(--c)}
-.rc h3{display:flex;justify-content:space-between;align-items:baseline;font:700 22px var(--display);color:var(--c)}
-.rc h3 small{font:600 13px var(--body);color:var(--muted)}
-.rc .pts{font:700 34px/1 var(--display);margin:14px 0 2px}
-.rc .pts small{font:500 14px var(--body);color:var(--muted);margin-left:8px}
-.rc dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin-top:12px;font-size:14px}
-.rc dt{color:var(--muted)}.rc dd{margin:0;font-weight:700;text-align:right;color:var(--money);font-variant-numeric:tabular-nums}
-.rc p{margin-top:12px;font-size:14px;color:var(--muted)}
-.rc p b{color:var(--text);font-weight:600}
+.decs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.dec{--c:var(--money);display:grid;align-content:space-between;gap:8px;border-radius:20px;padding:14px;min-width:0;background:radial-gradient(120% 110% at 100% 0%,color-mix(in srgb,var(--c) 24%,transparent),transparent 60%),var(--panel);border:1px solid color-mix(in srgb,var(--c) 38%,transparent);transition:box-shadow .3s,border-color .3s}
+.dec:focus-within{border-color:var(--c);box-shadow:0 0 30px -10px var(--c)}
+.dec span{font-weight:600;font-size:14px;color:var(--c)}
+.dec input{width:100%;min-width:0;background:rgba(0,0,0,.3);border:0;outline:0;border-radius:12px;padding:8px 4px;text-align:center;font:700 30px var(--display)}
+.pick .seg{margin-bottom:24px}
+.pick h3{font:500 16px var(--display);margin-bottom:10px}
+.targets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:14px}
+.tg{--c:var(--money);border-radius:18px;padding:15px 16px;background:var(--panel);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);box-shadow:0 14px 30px -22px var(--c);transition:transform .35s var(--ease),border-color .4s}
+.tg.no{--c:var(--danger)}
+.tg:hover{transform:translateY(-3px);border-color:var(--c)}
+.tg .head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:700}
+.tg .head small{font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap}
+.meter{height:7px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:11px 0 9px}
+.meter i{display:block;height:100%;background:var(--c);width:var(--w);transition:width .5s var(--ease),background .3s;animation:grow .8s var(--ease) both}
+@keyframes grow{from{width:0}}
+.tg p{font-size:14px;font-weight:600;color:var(--c)}
 
 /* farms */
-.farmtabs{margin-bottom:22px}
+.step{display:flex;align-items:center;justify-content:space-between;gap:2px;background:rgba(0,0,0,.3);border-radius:12px;padding:4px 2px}
+.step input{flex:1;width:100%;min-width:0;background:none;border:0;outline:0;padding:0;text-align:center;font:700 22px var(--display);-moz-appearance:textfield;appearance:textfield}
+.step input::-webkit-inner-spin-button{display:none}
+.step button{flex:none;width:28px;height:38px;border-radius:10px;font-size:22px;color:var(--c);transition:background .25s,transform .2s var(--ease)}
+.step button:hover{background:color-mix(in srgb,var(--c) 18%,transparent)}
+.step button:active{transform:scale(.88)}
+.step button:disabled{opacity:.25;cursor:default;background:none;transform:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chips.six{display:grid;grid-template-columns:repeat(6,1fr);max-width:372px}
+.chips.chips.six button{min-width:0;padding-inline:0}
+.chips button{min-width:52px;padding:10px 16px;border-radius:999px;font-weight:600;color:var(--muted);background:var(--panel);border:1px solid var(--line);transition:background .25s,color .25s,box-shadow .3s}
+.chips button[aria-pressed="true"]{background:var(--c,var(--money));color:#0b0712;box-shadow:0 0 22px -6px var(--c,var(--money))}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px;margin-bottom:20px}
 .tile{border-radius:20px;padding:16px 18px;background:radial-gradient(120% 110% at 100% 0%,color-mix(in srgb,var(--c) 22%,transparent),transparent 60%),var(--panel);border:1px solid color-mix(in srgb,var(--c) 34%,transparent);animation:deal .6s var(--ease) both;animation-delay:calc(var(--i)*70ms)}
 .tile span{display:block;font-size:13px;color:var(--muted)}
 .tile b{display:block;font:700 28px/1.2 var(--display);color:var(--c);margin:4px 0 2px}
 .tile small{color:var(--muted);font-size:13px}
-.tnote{padding:12px 16px 0;color:var(--muted);font-size:14px}
+@media (max-width:719px){.tiles>.tile:last-child:nth-child(3){grid-column:1/-1}}
 
 @media (max-width:780px){
   .wrap{padding:34px 16px 60px}
   .seg{max-width:none}
-  /* tables become stacked rows so nothing hides off to the side */
-  .scroll table,.scroll tbody,.scroll td{display:block}
-  .scroll thead{display:none}
-  .scroll tr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px;padding:14px;border-top:1px solid var(--line)}
-  .scroll td{border:0;padding:0;min-width:0;font-size:15px}
-  .scroll td:first-child{grid-column:1/-1;min-width:0}
-  .scroll td::before{content:attr(data-l);display:block;font-size:11px;font-weight:600;color:var(--muted)}
-  .scroll td:first-child::before{content:none}
-  .scroll td.m{white-space:normal}
-  .scroll td.wide{grid-column:1/-1}
-  .shade{padding:0;place-items:end center}
-  .sheet{max-height:94dvh;border-radius:26px 26px 0 0;border-bottom:0;transform:translateY(100%)}
-  .body{grid-template-columns:1fr;padding:14px}
-  .hero{padding:24px 20px 20px}
-  .tabs{flex-basis:100%}
-  .search{flex:none;width:100%}
+  #nav button{font-size:14px}
+  /* phone: number on top, big - and + under it */
+  .step{display:grid;grid-template-columns:1fr 1fr}
+  .step input{grid-column:1/-1;order:-1;height:36px}
+  .step button{width:100%}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important}
@@ -256,7 +247,7 @@ th.r-u{color:var(--money)}th.r-e{color:var(--purple)}th.r-l{color:var(--gold)}
     <button data-s="keys" aria-pressed="true">Keys</button>
     <button data-s="clan" aria-pressed="false">Clan</button>
     <button data-s="raid" aria-pressed="false">Raiding</button>
-    <button data-s="farms" aria-pressed="false">Farms</button>
+    <button data-s="farms" aria-pressed="false">Weed farm</button>
   </nav>
   <div class="view" id="v-clan" hidden></div>
   <div class="view" id="v-raid" hidden></div>
@@ -283,7 +274,7 @@ th.r-u{color:var(--money)}th.r-e{color:var(--purple)}th.r-l{color:var(--gold)}
 <div class="shade" id="shade"><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="title"></div></div>
 
 <script src="keys.js"></script>
-<script src="clan.js"></script>
+<script src="clan.js?v=7"></script>
 <script>
 const $ = s => document.querySelector(s);
 const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -471,50 +462,132 @@ $("#info-checked").textContent = "snapshot " + INFO_CHECKED;
 const SECTIONS = {
   keys:  { h:"Rob Run keys", p:"Pick the key you found. See what to bring before you drive over there.", c:"#f4f1ff" },
   clan:  { h:"Clan businesses", p:"Every Looty Bay business, how big the fight is and what it pays your clan.", c:"#4da3ff" },
-  raid:  { h:"Raiding", p:"How much defense a building can have, and what each fuse and decoder is worth.", c:"#ff5a72" },
-  farms: { h:"Farms and prices", p:"Weed, chemical lab and crates: what they cost to set up and what everything sells for.", c:"#41e58b" },
+  raid:  { h:"Raiding", p:"Put in your decoders and see what you can get into.", c:"#ff5a72" },
+  farms: { h:"Weed farm", p:"Set what you have and see how long it takes and what it pays.", c:"#41e58b" },
 };
 const SK = Object.keys(SECTIONS);
-function table(t){
-  const rc = h => /^Uncommon/.test(h) ? "r-u" : /^Epic/.test(h) ? "r-e" : /^Legendary/.test(h) ? "r-l" : "";
-  return `<div class="panel"><h3>${t.title}</h3><div class="scroll"><table>
-    <thead><tr>${t.head.map(h => `<th class="${rc(h)}">${h}</th>`).join("")}</tr></thead>
-    <tbody>${t.rows.map(r => `<tr>${r.map((c,i) => `<td data-l="${t.head[i]}" class="${/^\$/.test(c) ? "m" : c.length > 22 ? "wide" : ""}">${c}</td>`).join("")}</tr>`).join("")}</tbody>
-  </table></div>${t.note ? `<p class="tnote">${t.note}</p>` : ""}</div>`;
-}
 function renderClan(){
   $("#v-clan").innerHTML = `<div class="tiers">${CLAN.tiers.map((t,i) => `
     <article class="tier" style="--i:${i}">
       <div class="head"><b>${t.fight}</b><span>${t.name} business</span></div>
       <div class="pay"><div><span>Min. clan balance</span><b>${t.claim}</b></div><div><span>Per hour</span><b>${t.hour}</b></div><div><span>Per 4 hours</span><b>${t.four}</b></div></div>
-      <ul class="names">${t.list.map(n => `<li>${n}</li>`).join("")}</ul>
+      <ul class="names">${t.list.map(([n,spots]) => `<li><b>${n}</b>${spots ? `<span>${spots.map(x => `<i>${x}</i>`).join("")}</span>` : ""}</li>`).join("")}</ul>
     </article>`).join("")}</div>
     <p class="callout">${CLAN.cycle}</p><p class="callout">${CLAN.district}</p>`;
 }
+const saved = (() => { try{ return JSON.parse(localStorage.getItem("robrun-raid")) || {} }catch{ return {} } })();
+const have = { green: saved.green || 0, purple: saved.purple || 0, gold: saved.gold || 0 };
+let fuse = RAID.fuses[saved.fuse] ? saved.fuse : "green";
+const color = id => id === "green" ? "var(--money)" : `var(--${id})`;
+/* least wasted points first, then saves gold, then purple */
+function pick(need){
+  let best = null;
+  for(let g = 0; g <= Math.min(have.gold, Math.ceil(need/5)); g++)
+    for(let p = 0; p <= Math.min(have.purple, Math.ceil(need/3)); p++){
+      const n = Math.max(0, need - 5*g - 3*p);
+      if(n > have.green) continue;
+      const waste = n + 3*p + 5*g - need;
+      if(!best || waste < best.waste) best = { waste, green:n, purple:p, gold:g };
+    }
+  return best;
+}
+function results(){
+  const power = have.green + 3*have.purple + 5*have.gold, pts = RAID.fuses[fuse].pts;
+  const list = RAID.structures.map(([name, base, slots]) => ({ name, need: base + slots*pts }))
+    .sort((a,b) => (a.need > power) - (b.need > power) || b.need - a.need);
+  $("#targets").innerHTML = list.map(t => {
+    const u = pick(t.need);
+    const say = u ? "Use " + ["gold","purple","green"].filter(c => u[c]).map(c => `${u[c]} ${c}`).join(" + ") : `${t.need - power} ${t.need - power === 1 ? "point" : "points"} short`;
+    return `<article class="tg${u ? "" : " no"}"><div class="head">${t.name}<small>${t.need} defense</small></div>
+      <div class="meter"><i style="--w:${Math.min(100, power/t.need*100)}%"></i></div><p>${say}</p></article>`;
+  }).join("");
+}
+function keep(){ try{ localStorage.setItem("robrun-raid", JSON.stringify({ ...have, fuse })) }catch{} }
+function fuseUI(){
+  const ids = Object.keys(RAID.fuses), seg = $("#fuses");
+  seg.style.setProperty("--i", ids.indexOf(fuse)); seg.style.setProperty("--sc", color(fuse));
+  seg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.fuse === fuse));
+}
 function renderRaid(){
-  const R = RAID, mx = Math.max(...R.structures.map(s => s[5]));
-  const bar = (s,r) => { const w = v => (v/mx*100)+"%";
-    return `<div class="bar2" style="--r:${r}"><i style="width:${w(s[1])};background:#8f87aa"></i><i style="width:${w(s[3]-s[1])};background:var(--money)"></i><i style="width:${w(s[4]-s[3])};background:var(--purple)"></i><i style="width:${w(s[5]-s[4])};background:var(--gold)"></i></div>`; };
-  $("#v-raid").innerHTML = `<p class="lead">${R.how}</p>
-    <div class="rar">${R.rarities.map((r,i) => `<article class="rc" style="--i:${i};--c:${r.id==="green"?"var(--money)":`var(--${r.id})`}">
-      <h3>${r.name}<small>${r.tag}</small></h3>
-      <div class="pts">${r.pts}<small>defense per fuse or decoder</small></div>
-      <dl><dt>Fuse buy</dt><dd>${r.fuse}</dd><dt>Fuse research</dt><dd>${r.research}</dd><dt>Decoder worth</dt><dd>${r.decoder}</dd><dt>Hack time</dt><dd>12 sec</dd></dl>
-      <p><b>Fuse:</b> ${r.fuseHow}</p><p><b>Decoder:</b> ${r.decHow}</p></article>`).join("")}</div>
-    <div class="panel" style="margin-top:20px"><h3>Defense of every structure</h3>
-      <div class="legend"><span style="--k:#8f87aa">Base</span><span style="--k:var(--money)">Green fuses</span><span style="--k:var(--purple)">Purple fuses</span><span style="--k:var(--gold)">Gold fuses</span></div>
-      <div class="scroll"><table><thead><tr><th>Structure</th><th>Base</th><th>Fuse slots</th><th class="r-u">All green</th><th class="r-e">All purple</th><th class="r-l">Max (all gold)</th><th>Gold decoders at max</th></tr></thead>
-      <tbody>${R.structures.map((s,r) => `<tr><td>${s[0]}${s[7] ? `<span class="sub2">${s[7]}</span>` : ""}${bar(s,r)}</td>${["Base","Fuse slots","All green","All purple","Max (all gold)","Gold decoders"].map((l,i) => `<td data-l="${l}">${s[i+1]}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-      <p class="tnote">${R.structNote}</p></div>`;
+  const ids = Object.keys(RAID.fuses), Cap = s => s[0].toUpperCase() + s.slice(1);
+  $("#v-raid").innerHTML = `
+    <div class="decs">${ids.map(id => `<label class="dec" style="--c:${color(id)}"><span>${Cap(id)} decoders</span>
+      <input type="number" min="0" max="999" inputmode="numeric" data-dec="${id}" value="${have[id] || ""}" placeholder="0"></label>`).join("")}</div>
+    <div class="pick"><h3>Fuses in the box (full box)</h3>
+      <div class="seg" id="fuses" style="--n:3"><span class="pill"></span>${ids.map(id => `<button data-fuse="${id}">${Cap(id)}</button>`).join("")}</div></div>
+    <div class="targets" id="targets"></div>`;
+  fuseUI(); results();
 }
-let farm = FARMS[0].id;
-function renderFarms(){
-  const i = FARMS.findIndex(f => f.id === farm), f = FARMS[i];
-  $("#v-farms").innerHTML = `<nav class="seg farmtabs" style="--n:${FARMS.length};--i:${i};--sc:${f.color}"><span class="pill"></span>${FARMS.map(x => `<button data-f="${x.id}" aria-pressed="${x.id===farm}">${x.label}</button>`).join("")}</nav>
-    ${f.tiles.length ? `<div class="tiles" style="--c:${f.color}">${f.tiles.map((t,n) => `<div class="tile" style="--i:${n}"><span>${t[0]}</span><b>${t[1]}</b><small>${t[2]}</small></div>`).join("")}</div>` : ""}
-    ${f.tables.map(table).join("")}`;
+$("#v-raid").addEventListener("input", e => {
+  const id = e.target.dataset.dec; if(!id) return;
+  have[id] = Math.min(999, Math.max(0, parseInt(e.target.value, 10) || 0));
+  keep(); results();
+});
+$("#v-raid").addEventListener("click", e => {
+  const b = e.target.closest("[data-fuse]"); if(!b) return;
+  fuse = b.dataset.fuse; keep(); fuseUI(); results();
+});
+const calc = (() => {
+  const d = { tables:1, we:0, wp:0, wl:0, fan:false, pump:false, uv:false };
+  try{ return Object.assign(d, JSON.parse(localStorage.getItem("robrun-farm3"))) }catch{ return d }
+})();
+const COLORS = [["g","Green","var(--money)","green"],["p","Purple","var(--purple)","purple"],["l","Gold","var(--gold)","gold"]];
+/* weed: every table is full of green until you say otherwise; "we" counts the empty spots */
+const spots = () => calc.tables * 6;
+const value = key => key === "wg" ? spots() - calc.we - calc.wp - calc.wl : calc[key];
+const total = x => value(x+"g") + value(x+"p") + value(x+"l");
+function limits(key){
+  if(key === "tables") return [1, 6];
+  if(key === "wg") return [0, spots() - calc.wp - calc.wl];
+  if(key === "wp") return [0, spots() - calc.wl];
+  return [0, spots() - calc.wp];
 }
-$("#v-farms").addEventListener("click", e => { const b = e.target.closest("[data-f]"); if(b){ farm = b.dataset.f; renderFarms(); } });
+function put(key, v){
+  const [lo,hi] = limits(key); v = Math.min(hi, Math.max(lo, v));
+  if(key === "wg"){ calc.we = spots() - calc.wp - calc.wl - v; return; }
+  calc[key] = v;
+  if(key === "tables"){ calc.we = 0; calc.wl = Math.min(calc.wl, spots()); calc.wp = Math.min(calc.wp, spots() - calc.wl); }
+  if(key === "wp" || key === "wl") calc.we = Math.min(calc.we, spots() - calc.wp - calc.wl);
+}
+function step(key, label, color){
+  return `<div class="dec" style="--c:${color}"><span>${label}</span><div class="step"><button data-step="${key}" data-by="-1" aria-label="Less: ${label}">−</button><input type="number" inputmode="numeric" data-num="${key}" aria-label="${label}"><button data-step="${key}" data-by="1" aria-label="More: ${label}">+</button></div></div>`;
+}
+const out = (id, label) => `<div class="tile"><span>${label}</span><b id="${id}"></b></div>`;
+const colorSteps = (x, noun) => `<div class="decs">${COLORS.map(c => step(x+c[0], `${c[1]} ${noun}`, c[2])).join("")}</div>`;
+const weedPage = () => `<div style="--c:#8be04e"><div class="pick"><h3>Grow tables</h3><div class="chips six">${[1,2,3,4,5,6].map(n => `<button data-tables="${n}">${n}</button>`).join("")}</div></div>
+    ${colorSteps("w","plants")}
+    <div class="pick"><h3>Upgrades you have</h3><div class="chips">${WEED.upgrades.map(u => `<button data-toggle="${u.id}">${u.name}</button>`).join("")}</div></div>
+    <div class="tiles">${out("w-time","Grow time")}${out("w-harvest","Per harvest")}${out("w-hour","Per hour")}</div></div>`;
+const mins = m => +m.toFixed(1) + " min";
+const worth = (x, price) => COLORS.reduce((a,c) => a + value(x+c[0]) * price[c[3]], 0);
+function update(){
+  const root = $("#v-farms");
+  root.querySelectorAll("[data-tables]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.tables === calc.tables));
+  root.querySelectorAll("[data-toggle]").forEach(b => b.setAttribute("aria-pressed", !!calc[b.dataset.toggle]));
+  root.querySelectorAll("[data-step]").forEach(b => { const k = b.dataset.step, next = value(k) + +b.dataset.by, [lo,hi] = limits(k); b.disabled = next < lo || next > hi; });
+  root.querySelectorAll("[data-num]").forEach(i => { if(i !== document.activeElement) i.value = value(i.dataset.num); });
+  const owned = WEED.upgrades.filter(u => calc[u.id]);
+  const time = WEED.minutes * (1 - owned.reduce((a,u) => a + u.cut, 0));
+  const harvest = WEED.bags * worth("w", WEED.price);
+  $("#w-time").textContent = mins(time);
+  $("#w-harvest").textContent = money(harvest);
+  $("#w-hour").textContent = money(harvest * 60 / time);
+}
+function renderFarms(){ $("#v-farms").innerHTML = weedPage(); update(); }
+function saveFarm(){ try{ localStorage.setItem("robrun-farm3", JSON.stringify(calc)) }catch{} }
+$("#v-farms").addEventListener("click", e => {
+  const b = e.target.closest("button"); if(!b) return;
+  const d = b.dataset;
+  if(d.toggle) calc[d.toggle] = !calc[d.toggle];
+  if(d.tables) put("tables", +d.tables);
+  if(d.step) put(d.step, value(d.step) + +d.by);
+  saveFarm(); update();
+});
+$("#v-farms").addEventListener("input", e => {
+  const k = e.target.dataset.num; if(!k || e.target.value === "") return;
+  put(k, parseInt(e.target.value, 10) || 0); saveFarm(); update();
+});
+$("#v-farms").addEventListener("focusout", e => { if(e.target.dataset.num) e.target.value = value(e.target.dataset.num); });
 renderClan(); renderRaid(); renderFarms();
 let section = "keys";
 function setSection(s){
